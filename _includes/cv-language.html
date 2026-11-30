@@ -1,0 +1,4 @@
+<nav class="cv-language" aria-label="{% if page.lang == 'fr' %}Langue du CV{% else %}CV language{% endif %}">
+  <a href="{{ '/cv/' | relative_url }}" lang="en" hreflang="en" aria-label="English"{% if page.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+  <a href="{{ '/fr/cv/' | relative_url }}" lang="fr" hreflang="fr" aria-label="Français"{% if page.lang == 'fr' %} aria-current="page"{% endif %}>FR</a>
+</nav>

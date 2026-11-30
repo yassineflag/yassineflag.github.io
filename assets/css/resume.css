@@ -1,0 +1,153 @@
+.content.cv-page {
+  --cv-rule: color-mix(in srgb, currentColor 24%, transparent);
+  max-width: 48rem;
+  padding-block: 1.6rem 0.5rem;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.cv-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+}
+
+.content.cv-page .cv-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: clamp(1.7rem, 4vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.content.cv-page .cv-header p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.content.cv-page .cv-linkedin {
+  display: inline-grid;
+  width: 1.65rem;
+  height: 1.65rem;
+  margin-inline-start: 0.2rem;
+  place-items: center;
+  vertical-align: middle;
+  border: 0;
+  color: inherit;
+  font-size: 1.05rem;
+}
+
+.content.cv-page .cv-linkedin:hover {
+  color: var(--link-color);
+}
+
+.cv-language {
+  display: inline-flex;
+  border: 1px solid var(--cv-rule);
+  border-radius: 0.3rem;
+}
+
+.content.cv-page .cv-language a {
+  padding: 0.38rem 0.67rem;
+  border: 0;
+  color: inherit;
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.content.cv-page .cv-language a + a {
+  border-inline-start: 1px solid var(--cv-rule);
+}
+
+.content.cv-page .cv-language a[aria-current='page'],
+.content.cv-page .cv-language a:hover {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+:is(.cv-language a, .cv-linkedin):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.cv-section {
+  margin-top: 1.7rem;
+}
+
+.content.cv-page .cv-section h2 {
+  margin: 0 0 0.8rem;
+  padding-bottom: 0.27rem;
+  border-bottom: 1px solid var(--cv-rule);
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.content.cv-page .cv-section > p {
+  margin-bottom: 0.65rem;
+}
+
+.cv-entry + .cv-entry {
+  margin-top: 1.3rem;
+}
+
+.cv-entry-header {
+  display: grid;
+  gap: 0.13rem 1rem;
+  margin-bottom: 0.68rem;
+}
+
+.content.cv-page .cv-entry-header h3 {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.content.cv-page .cv-entry-organization {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.cv-entry-date,
+.cv-entry-place {
+  font-size: 0.88rem;
+  color: var(--text-muted-color);
+}
+
+.content.cv-page .cv-list-label {
+  margin: 0.7rem 0 0.25rem;
+  font-size: 0.94rem;
+}
+
+.content.cv-page ul {
+  margin: 0 0 0.75rem;
+  padding-inline-start: 1.15rem;
+}
+
+.content.cv-page li + li {
+  margin-top: 0.24rem;
+}
+
+@media (min-width: 42rem) {
+  .cv-entry-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .cv-entry-date,
+  .cv-entry-place {
+    text-align: end;
+  }
+}
+
+@media print {
+  .cv-language {
+    display: none;
+  }
+
+  .cv-page :is(h2, .cv-entry-header, .cv-list-label) {
+    break-after: avoid;
+  }
+}

@@ -1,0 +1,4 @@
+{% assign linkedin = site.data.contact | where: 'type', 'linkedin' | first %}
+<a class="cv-linkedin" href="{{ linkedin.url | escape }}" aria-label="LinkedIn" title="LinkedIn" rel="me">
+  <i class="{{ linkedin.icon | escape }}" aria-hidden="true"></i>
+</a>

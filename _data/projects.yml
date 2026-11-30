@@ -1,0 +1,22 @@
+- id: modemdiag
+  title: ModemDiag
+  url: https://github.com/yassineflag/ModemDiag
+  description: A desktop tool for testing LTE, 5G, NB-IoT and GNSS modems over a serial port. Save a sequence of AT commands, rerun it, and inspect each result beside the session log.
+  image:
+    path: /assets/img/projects/modemdiag.png
+    width: 1440
+    height: 1180
+    alt: ModemDiag radio dashboard with serving cells, LTE and 5G status, and a signal history chart.
+- id: beaglebone
+  title: BeagleBone Black
+  url: https://github.com/yassineflag/embedded-linux-BBB-automation
+  description: An embedded Linux build that assembles U-Boot, the kernel and a BusyBox root filesystem into a bootable SD image. I wrote the SSD1315 OLED driver and configured the existing motion sensor and push-button drivers in the board’s Device Tree.
+- id: usb-ip
+  title: USB/IP GUI
+  url: https://github.com/yassineflag/usbipd-GUI
+  description: A desktop utility that keeps a USB serial adapter attached to a Linux VM across board resets.
+  image:
+    path: /assets/img/projects/usb-ip.png
+    width: 900
+    height: 620
+    alt: USB/IP GUI Linux client listing USB devices with a serial adapter attached.
