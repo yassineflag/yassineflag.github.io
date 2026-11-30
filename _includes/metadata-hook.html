@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+{% if page.url == '/' %}
+  <style>
+    #sidebar .nav-item:first-child > .nav-link {
+      color: var(--sidebar-active-color);
+      background-color: var(--sidebar-hover-bg);
+    }
+  </style>
+{% endif %}
+{% if page.url == '/cv/' or page.url == '/fr/cv/' %}
+  <link rel="stylesheet" href="{{ '/assets/css/resume.css' | relative_url }}">
+  <link rel="alternate" hreflang="en" href="{{ '/cv/' | absolute_url }}">
+  <link rel="alternate" hreflang="fr" href="{{ '/fr/cv/' | absolute_url }}">
+{% endif %}
+{% if page.url == '/services/' %}
+  <link rel="stylesheet" href="{{ '/assets/css/consulting.css' | relative_url }}">
+{% endif %}
