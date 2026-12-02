@@ -343,7 +343,7 @@
     const results = tag('nav');
     results.className = 'notes-tree';
     results.setAttribute('aria-label', 'Engineering notes folders');
-    let expanded = new Set(['os-and-firmware', 'os-and-firmware/embedded-linux']);
+    let expanded = null;
     let searching = false;
     root.replaceChildren();
     if (folder) root.append(link('All engineering notes', page()));
