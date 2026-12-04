@@ -1,0 +1,19 @@
+Third-party assets used by this site
+
+The Chirpy theme is distributed under the MIT licence. See LICENSE-chirpy.txt.
+Chirpy static assets were sourced from the theme's pinned upstream revision.
+See LICENSE-chirpy-static-assets.txt and the individual licences below.
+
+Chirpy static assets (revision 5cde3f0076b62e45fc68291893cf7d93e122adb7)
+https://github.com/cotes2020/chirpy-static-assets/tree/5cde3f0076b62e45fc68291893cf7d93e122adb7
+
+Lato and Source Sans Pro: SIL Open Font License, see the OFL.txt files under fonts/.
+Font Awesome Free 7.2.0: see fontawesome-free/LICENSE.txt for the code, fonts and icon terms.
+Clipboard 2.0.11, Day.js 1.11.21, GLightbox 3.3.1, Loading Attribute Polyfill 2.1.1,
+Simple Jekyll Search 1.10.0 and Tocbot 4.36.8: see the licence in each component directory.
+
+Mermaid 12.3.0: https://github.com/mermaid-js/mermaid
+The browser bundle and licence are from the upstream mermaid 12.3.0 npm package.
+See mermaid/LICENSE.txt and the copyright notices retained inside the browser bundle.
+
+These notices apply to third-party assets. The site's content has its own rights.

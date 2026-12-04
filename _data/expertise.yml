@@ -1,0 +1,57 @@
+domains:
+  - Embedded Linux & Platform Engineering
+  - Wireless Connectivity
+  - Software Architecture & Development
+  - System Reliability & Validation
+
+layers:
+  - title: Application & System Software
+    detail: C/C++, Applications, System Services, Middleware
+    icon: code
+  - title: Networking & Wireless Connectivity
+    detail: Wi-Fi, 4G/5G, Bluetooth, GNSS, C-V2X, TCP/IP
+    icon: tower-broadcast
+  - title: Embedded Operating Systems
+    detail: Linux, Yocto, OpenWrt, RootFS, System Integration
+    icon: terminal
+  - title: Low-Level Software
+    detail: Kernel, BSP, Device Drivers, Bootloader, Device Tree
+    icon: layer-group
+  - title: Hardware & Semiconductor Platforms
+    detail: SoCs, Hardware Interfaces, Electronics, RF Systems
+    icon: microchip
+
+areas:
+  - title: Embedded Linux & BSP Engineering
+    icon: terminal
+    description: Development, customization and integration of embedded Linux platforms, from board support and kernel components to system services and complete Linux distributions.
+    tags: [Linux, Yocto, OpenWrt, BSP, Kernel, Device Tree, Bootloader]
+  - title: Wireless Connectivity
+    icon: tower-broadcast
+    description: Wireless software development, system integration and troubleshooting across automotive platforms, telecommunications and connected devices.
+    tags: [Wi-Fi, LTE, 5G NR, Bluetooth, GNSS, C-V2X, NTN]
+  - title: Software Architecture & Development
+    icon: code-branch
+    description: Design and development of reliable embedded software, system services, middleware and maintainable software architectures.
+    tags: [C, C++, POSIX, IPC, Multithreading, Software Architecture]
+  - title: Networking & System Integration
+    icon: network-wired
+    description: Integration of hardware, software, networking stacks, semiconductor platforms and communication subsystems.
+    tags: [TCP/IP, Linux Networking, Qualcomm SoCs, QMI, TelAF, SDK Integration]
+  - title: Debugging & Performance Optimization
+    icon: wave-square
+    description: Root-cause analysis of software, firmware and connectivity issues, including performance bottlenecks, system stability and interoperability.
+    tags: [GDB, QXDM, Wireshark, System Tracing, Protocol Analysis, Diagnostics]
+  - title: Test Automation & System Validation
+    icon: flask-vial
+    description: Automated functional and regression testing, performance analysis, diagnostic tools and system reliability validation.
+    tags: [Python, Shell, Test Automation, Regression Testing, CI/CD, Performance Testing]
+
+activities:
+  - Embedded platform and software development.
+  - Chipset, modem and wireless technology integration.
+  - Software architecture and technical design.
+  - Complex system and connectivity troubleshooting.
+  - Platform modernization and performance optimization.
+  - Automated testing, validation and reliability improvement.
+  - Technical leadership and engineering collaboration.

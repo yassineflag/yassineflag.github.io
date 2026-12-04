@@ -8,13 +8,13 @@ I’m an embedded systems architect and software engineer based in Paris, specia
 
 My work spans software architecture, development, integration and troubleshooting across automotive connectivity, telecommunications, home gateways and connected devices.
 
-This website brings together my technical explorations, engineering projects, open-source work and professional consulting services.
+This website brings together my technical explorations, engineering projects, open-source work and professional expertise.
 
 ## Explore the website
 
 - [Engineering Notes]({{ '/notes/' | relative_url }})
 - [Projects & Open Source]({{ '/projects/' | relative_url }})
-- [Engineering & Consulting]({{ '/services/' | relative_url }})
+- [Engineering Expertise]({{ '/expertise/' | relative_url }})
 
 ## Latest Projects
 

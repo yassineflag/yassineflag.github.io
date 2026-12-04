@@ -302,6 +302,10 @@
   max-width: 65ch;
 }
 
+.consulting-contact-copy p + p {
+  margin-top: 0.6rem;
+}
+
 .consulting-contact-actions {
   display: flex;
   flex-wrap: wrap;

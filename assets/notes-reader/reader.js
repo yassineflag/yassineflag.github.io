@@ -125,7 +125,7 @@
         if (url.pathname.startsWith(prefix)) relative = url.pathname.slice(prefix.length);
       }
     }
-    if (relative === undefined) return url.href;
+    if (relative === undefined) return image ? null : url.href;
     const target = decodeURIComponent(relative).replace(/\/$/, '');
     if (!target) return page();
     if (!validPath(target)) return null;
@@ -168,7 +168,13 @@
       const attr = name === 'a' ? 'href' : 'src';
       const original = source.getAttribute(attr);
       let href;
-      try { href = destination(original, path, name === 'img'); } catch { /* Unusable source URL. */ }
+      try {
+        href = destination(original, path, name === 'img');
+        if (name === 'img' && !href) {
+          const external = destination(original, path);
+          if (external) return link(source.getAttribute('alt') || 'Open external image', external);
+        }
+      } catch { /* Unusable source URL. */ }
       if (href) node.setAttribute(attr, href);
       if (name === 'img') {
         node.alt = redactContacts(source.getAttribute('alt') || '');
@@ -189,19 +195,28 @@
   let mermaidLoader;
   let diagramId = 0;
 
+  function loadMermaid() {
+    return new Promise((resolve, reject) => {
+      const script = tag('script');
+      script.src = root.dataset.mermaidUrl;
+      script.onload = () => resolve(window.mermaid);
+      script.onerror = reject;
+      document.head.append(script);
+    }).then(mermaid => {
+      mermaid.initialize({
+        startOnLoad: false,
+        securityLevel: 'strict',
+        suppressErrorRendering: true,
+        htmlLabels: false,
+        theme: 'neutral'
+      });
+      return mermaid;
+    });
+  }
+
   async function renderDiagram(figure) {
     try {
-      mermaidLoader ??= import('https://cdn.jsdelivr.net/npm/mermaid@12.3.0/dist/mermaid.esm.min.mjs')
-        .then(({ default: mermaid }) => {
-          mermaid.initialize({
-            startOnLoad: false,
-            securityLevel: 'strict',
-            suppressErrorRendering: true,
-            htmlLabels: false,
-            theme: 'neutral'
-          });
-          return mermaid;
-        });
+      mermaidLoader ??= loadMermaid();
       const mermaid = await mermaidLoader;
       const source = figure.textContent
         .replace(/^\s*---\s*\n[\s\S]*?\n---\s*(?:\n|$)/, '')

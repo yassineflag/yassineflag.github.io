@@ -8,7 +8,6 @@ url: "https://yassineflag.github.io"
 baseurl: ""
 avatar: /assets/img/avatar.jpg
 social_preview_image: /assets/img/profile-card.png
-contact_form_id: ""
 
 github:
   username: yassineflag
@@ -20,6 +19,10 @@ social:
 
 pwa:
   enabled: false
+
+assets:
+  self_host:
+    enabled: true
 
 collections:
   tabs:
@@ -38,4 +41,5 @@ exclude:
   - archive
   - vendor
   - CV_Reference
+  - docs
   - README.md

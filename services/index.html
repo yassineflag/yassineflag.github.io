@@ -1,0 +1,19 @@
+---
+layout: null
+permalink: /services/
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Engineering Expertise</title>
+    <link rel="canonical" href="{{ '/expertise/' | absolute_url }}">
+    <meta http-equiv="refresh" content="0; url={{ '/expertise/' | relative_url }}">
+  </head>
+  <body>
+    <p><a href="{{ '/expertise/' | relative_url }}">Engineering Expertise</a></p>
+    {% assign legal = site.pages | where: 'url', '/legal/' | first %}
+    {% if legal %}<footer><a href="{{ legal.url | relative_url }}">Legal &amp; Privacy</a></footer>{% endif %}
+  </body>
+</html>
